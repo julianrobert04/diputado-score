@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-23T23:25:46.328Z",
+  "updatedAt": "2026-12-01T01:03:32.211Z",
   "source": "https://www.asamblea.go.cr/pa/datosabiertos/",
   "attendanceMonths": [],
   "tripMonths": [],
-  "medUpdatedAt": "2026-11-23T23:25:46.328Z",
+  "medUpdatedAt": "2026-12-01T01:03:32.211Z",
   "projectsTerm": "2026-2030",
   "avgViajes": null,
   "avgPermRatio": 0,
@@ -25,9 +25,9 @@
       "votTotal": 2169,
       "med": {
         "pos": 37,
-        "neg": 63,
-        "neu": 113,
-        "total": 213
+        "neg": 66,
+        "neu": 121,
+        "total": 224
       },
       "medSeen": [
         "15047fa54463",
@@ -242,7 +242,18 @@
         "0281a5cb11c0",
         "419a1942daf1",
         "843dc90d9f1b",
-        "81ea3a4b06e3"
+        "81ea3a4b06e3",
+        "be8964495a4a",
+        "af8d1dbdf2a4",
+        "559b6c256d06",
+        "e00605577963",
+        "8b5665b97d4d",
+        "a0c1cc650b19",
+        "9a506f399fba",
+        "63273f50da33",
+        "e8ebdb1716cd",
+        "a5b506dadcb5",
+        "d21c5a4d7535"
       ],
       "nombreXlsx": "Acosta Jaén Nogui"
     },
@@ -263,8 +274,8 @@
       "med": {
         "pos": 10,
         "neg": 5,
-        "neu": 39,
-        "total": 54
+        "neu": 42,
+        "total": 57
       },
       "medSeen": [
         "5b5fe36e9573",
@@ -321,7 +332,10 @@
         "d40f1e9fe8e8",
         "490c620ac096",
         "0a9c21290856",
-        "0c21f8795bca"
+        "0c21f8795bca",
+        "a8e3c6364af9",
+        "69bdfac32822",
+        "5f5583dad5f2"
       ],
       "nombreXlsx": "Mora Montoya Kattya"
     },
@@ -342,8 +356,8 @@
       "med": {
         "pos": 4,
         "neg": 14,
-        "neu": 62,
-        "total": 80
+        "neu": 65,
+        "total": 83
       },
       "medSeen": [
         "ea41467b5e4e",
@@ -425,7 +439,10 @@
         "55d92ad14137",
         "14f7390eaaae",
         "7372be65b071",
-        "c6164e1aa6c4"
+        "c6164e1aa6c4",
+        "438ed3fc9098",
+        "95c440b687c0",
+        "7593c8c65914"
       ],
       "nombreXlsx": "Brunner Neibig Stephan"
     },
@@ -444,10 +461,10 @@
       "votAsis": 1996,
       "votTotal": 2169,
       "med": {
-        "pos": 19,
-        "neg": 41,
-        "neu": 59,
-        "total": 119
+        "pos": 20,
+        "neg": 43,
+        "neu": 60,
+        "total": 123
       },
       "medSeen": [
         "9a0ee3bde85e",
@@ -568,7 +585,11 @@
         "cbed0d34057e",
         "102e57be3914",
         "06e7e0a7a917",
-        "eb4a63a84670"
+        "eb4a63a84670",
+        "0caa5c76c292",
+        "7ba9edb1d849",
+        "7161a4196636",
+        "02cb9d7a5975"
       ],
       "nombreXlsx": "Ortega Guzmán Mayuli"
     },
@@ -589,8 +610,8 @@
       "med": {
         "pos": 13,
         "neg": 10,
-        "neu": 134,
-        "total": 157
+        "neu": 136,
+        "total": 159
       },
       "medSeen": [
         "834b1f0ccde5",
@@ -749,7 +770,9 @@
         "b04cbb5f00e3",
         "1d93dd312d2a",
         "af7ccc91c9f6",
-        "777e78271bcf"
+        "777e78271bcf",
+        "296ec05ae358",
+        "c641c9f50ded"
       ],
       "nombreXlsx": "Ramírez Zamora Gonzalo"
     },
@@ -769,9 +792,9 @@
       "votTotal": 2169,
       "med": {
         "pos": 15,
-        "neg": 4,
-        "neu": 43,
-        "total": 62
+        "neg": 5,
+        "neu": 44,
+        "total": 64
       },
       "medSeen": [
         "ea41467b5e4e",
@@ -834,7 +857,9 @@
         "1790613e7123",
         "cc5b56ca4289",
         "ca71b35645db",
-        "d0d29ef0dbac"
+        "d0d29ef0dbac",
+        "d5df9070b21e",
+        "6585a5d05e94"
       ],
       "nombreXlsx": "Müller Castro Anna Katharina"
     },
@@ -853,10 +878,10 @@
       "votAsis": 2142,
       "votTotal": 2169,
       "med": {
-        "pos": 29,
-        "neg": 10,
-        "neu": 42,
-        "total": 81
+        "pos": 30,
+        "neg": 11,
+        "neu": 45,
+        "total": 86
       },
       "medSeen": [
         "dea43931af5b",
@@ -939,7 +964,12 @@
         "24797d07051e",
         "7fe0f388369e",
         "e83e67594e90",
-        "b8debb373ee3"
+        "b8debb373ee3",
+        "7c66079bb8bf",
+        "185711d40dc9",
+        "780656747837",
+        "b8da5f92ccdc",
+        "975d17d77c42"
       ],
       "nombreXlsx": "Barzuna Thompson Antonio"
     },
@@ -1056,10 +1086,10 @@
       "votAsis": 2010,
       "votTotal": 2169,
       "med": {
-        "pos": 41,
-        "neg": 103,
-        "neu": 50,
-        "total": 194
+        "pos": 45,
+        "neg": 104,
+        "neu": 55,
+        "total": 204
       },
       "medSeen": [
         "c7d9afd35b61",
@@ -1255,7 +1285,17 @@
         "aa8e47bd8c8f",
         "fd746dc2d87d",
         "98ae230b644f",
-        "f13a54d2ee81"
+        "f13a54d2ee81",
+        "a90e6f4917a9",
+        "02484f672dc2",
+        "eb68be444d23",
+        "60b4dfe07bf5",
+        "3ed549dfe589",
+        "1702eb5ea443",
+        "db99eddf81be",
+        "933e37896542",
+        "6342024470b1",
+        "fde6d5ca893c"
       ],
       "nombreXlsx": "Villalobos Umaña José Miguel"
     },
@@ -1274,10 +1314,10 @@
       "votAsis": 1733,
       "votTotal": 2169,
       "med": {
-        "pos": 4,
+        "pos": 5,
         "neg": 6,
-        "neu": 61,
-        "total": 71
+        "neu": 63,
+        "total": 74
       },
       "medSeen": [
         "2a80f4b8164d",
@@ -1350,7 +1390,10 @@
         "aa6c2f7ab304",
         "0a9c21290856",
         "4b661f5758bb",
-        "5458282c3c6c"
+        "5458282c3c6c",
+        "afefee4826ec",
+        "2fe305e5fa0f",
+        "efabb1df3604"
       ],
       "nombreXlsx": "Murillo Marín Zaira"
     },
@@ -1371,8 +1414,8 @@
       "med": {
         "pos": 3,
         "neg": 4,
-        "neu": 73,
-        "total": 80
+        "neu": 77,
+        "total": 84
       },
       "medSeen": [
         "e8cac6cee8cf",
@@ -1454,7 +1497,11 @@
         "f013f4c6feaa",
         "185711d40dc9",
         "366f6ad9f10a",
-        "fd3707084ebd"
+        "fd3707084ebd",
+        "138c14b18110",
+        "f28dfab47b60",
+        "77de5eaa44e6",
+        "17c661634188"
       ],
       "nombreXlsx": "Bogantes Rivera Gerald"
     },
@@ -1581,9 +1628,9 @@
       "votTotal": 2169,
       "med": {
         "pos": 1,
-        "neg": 66,
+        "neg": 69,
         "neu": 61,
-        "total": 128
+        "total": 131
       },
       "medSeen": [
         "ea41467b5e4e",
@@ -1716,7 +1763,10 @@
         "8f9f49f9a446",
         "cf92ea678ffe",
         "074097f30c41",
-        "e63f4aafb2c5"
+        "e63f4aafb2c5",
+        "df060c580c83",
+        "ea8644edd1ec",
+        "9bc08ae671a4"
       ],
       "nombreXlsx": "Obaldía Álvarez Fernando"
     },
@@ -1792,10 +1842,10 @@
       "votAsis": 2133,
       "votTotal": 2169,
       "med": {
-        "pos": 56,
-        "neg": 53,
-        "neu": 77,
-        "total": 186
+        "pos": 59,
+        "neg": 57,
+        "neu": 79,
+        "total": 195
       },
       "medSeen": [
         "442e4afb112a",
@@ -1983,7 +2033,16 @@
         "626e72044220",
         "df417bd5aade",
         "d16a20970e85",
-        "eb5c9eeee5e9"
+        "eb5c9eeee5e9",
+        "3db1b7b2e926",
+        "1c9840894dc7",
+        "4ef37f63ab23",
+        "22295e3a1ab3",
+        "4c074ecfaf73",
+        "17c661634188",
+        "4929e9cd9cb0",
+        "0afc52046294",
+        "f860b1c94bd5"
       ],
       "nombreXlsx": "Jiménez Fallas Yara"
     },
@@ -2004,8 +2063,8 @@
       "med": {
         "pos": 10,
         "neg": 14,
-        "neu": 49,
-        "total": 73
+        "neu": 56,
+        "total": 80
       },
       "medSeen": [
         "cb72f396de11",
@@ -2080,7 +2139,14 @@
         "c028be791593",
         "c42eb3e66849",
         "59d1eae2a5bd",
-        "b864ed372603"
+        "b864ed372603",
+        "b3d59f85d60c",
+        "bfb896f61712",
+        "55d92ad14137",
+        "7cfea6c2aab3",
+        "1d5c1ebd6cb8",
+        "2985bdbd245f",
+        "eead26d5c2f1"
       ],
       "nombreXlsx": "Esquivel Rodríguez Marta Eugenia"
     },
@@ -2099,10 +2165,10 @@
       "votAsis": 2050,
       "votTotal": 2169,
       "med": {
-        "pos": 9,
+        "pos": 10,
         "neg": 5,
-        "neu": 79,
-        "total": 93
+        "neu": 85,
+        "total": 100
       },
       "medSeen": [
         "81d78a7b8e48",
@@ -2197,7 +2263,14 @@
         "9e4367504d62",
         "f226077e5753",
         "6dff2849cd64",
-        "620ecd0b5e21"
+        "620ecd0b5e21",
+        "185711d40dc9",
+        "2f6d6d9343b0",
+        "c59e68b09347",
+        "493988f6cd85",
+        "4b661f5758bb",
+        "f84a9430e039",
+        "0a9c21290856"
       ],
       "nombreXlsx": "Quesada Espinoza Juan Manuel"
     },
@@ -2358,8 +2431,8 @@
       "med": {
         "pos": 5,
         "neg": 6,
-        "neu": 48,
-        "total": 59
+        "neu": 51,
+        "total": 62
       },
       "medSeen": [
         "cce72f1124e4",
@@ -2420,7 +2493,10 @@
         "98fa63c24cee",
         "cbed0d34057e",
         "1eab5ac905b0",
-        "ba8ffa190bae"
+        "ba8ffa190bae",
+        "ea8644edd1ec",
+        "35e6e00adbf8",
+        "d984605ecc9b"
       ],
       "nombreXlsx": "Siézar Cárdenas Daniel"
     },
@@ -2441,8 +2517,8 @@
       "med": {
         "pos": 3,
         "neg": 58,
-        "neu": 50,
-        "total": 111
+        "neu": 57,
+        "total": 118
       },
       "medSeen": [
         "7b5bef7b27d0",
@@ -2556,7 +2632,14 @@
         "c324f1302589",
         "44e4a3d39ad7",
         "59d1eae2a5bd",
-        "e8545068815d"
+        "e8545068815d",
+        "dc045785f9c2",
+        "e91d0eabb97a",
+        "7983a71aad30",
+        "da6056d2baa9",
+        "f3fa9c974674",
+        "8b5665b97d4d",
+        "d984605ecc9b"
       ],
       "nombreXlsx": "Murillo Artavia Cindy"
     },
@@ -2691,8 +2774,8 @@
       "med": {
         "pos": 13,
         "neg": 34,
-        "neu": 61,
-        "total": 108
+        "neu": 64,
+        "total": 111
       },
       "medSeen": [
         "982253844a2f",
@@ -2803,7 +2886,10 @@
         "eb2c54b1bc49",
         "777f4f710168",
         "6e865c51769a",
-        "52b6cf9224fe"
+        "52b6cf9224fe",
+        "9f9169d50e02",
+        "d984605ecc9b",
+        "86740809cbf8"
       ],
       "nombreXlsx": "Mora Fallas Ariel"
     },
@@ -2824,8 +2910,8 @@
       "med": {
         "pos": 4,
         "neg": 16,
-        "neu": 47,
-        "total": 67
+        "neu": 48,
+        "total": 68
       },
       "medSeen": [
         "16daabab6057",
@@ -2894,7 +2980,8 @@
         "185711d40dc9",
         "59d1eae2a5bd",
         "222168e85692",
-        "eceaed1296f8"
+        "eceaed1296f8",
+        "d984605ecc9b"
       ],
       "nombreXlsx": "Esquivel Medrano Ana Ruth"
     },
@@ -2915,8 +3002,8 @@
       "med": {
         "pos": 2,
         "neg": 1,
-        "neu": 67,
-        "total": 70
+        "neu": 68,
+        "total": 71
       },
       "medSeen": [
         "8b60d728eeae",
@@ -2987,7 +3074,8 @@
         "1b1be6f364f4",
         "ed4b16cf937c",
         "d9ae6527eddc",
-        "9c7659ab6cde"
+        "9c7659ab6cde",
+        "f3fa9c974674"
       ],
       "nombreXlsx": "Artavia Carballo Osvaldo"
     },
@@ -3008,8 +3096,8 @@
       "med": {
         "pos": 9,
         "neg": 3,
-        "neu": 56,
-        "total": 68
+        "neu": 59,
+        "total": 71
       },
       "medSeen": [
         "848a22476ad9",
@@ -3079,7 +3167,10 @@
         "f56a6fecb6d4",
         "19b79e4ec102",
         "60409b76807c",
-        "30b462ed8829"
+        "30b462ed8829",
+        "77e8dff6b263",
+        "f3fa9c974674",
+        "f63612e3daa6"
       ],
       "nombreXlsx": "Ward Hudson Kristel"
     },
@@ -3319,10 +3410,10 @@
       "votAsis": 2025,
       "votTotal": 2169,
       "med": {
-        "pos": 28,
+        "pos": 31,
         "neg": 10,
-        "neu": 189,
-        "total": 227
+        "neu": 192,
+        "total": 233
       },
       "medSeen": [
         "3d69f18593b5",
@@ -3550,7 +3641,13 @@
         "31a7db4a93ee",
         "a44ba9437f2e",
         "1b73756926c8",
-        "1cfdffc463ba"
+        "1cfdffc463ba",
+        "6e6dbc3cdf74",
+        "67e469f3797f",
+        "e662b8f6c1d6",
+        "abeede4d2425",
+        "a2ac60b62d52",
+        "02ac17a802d7"
       ],
       "nombreXlsx": "Ramírez Bogantes Álvaro"
     },
@@ -3571,8 +3668,8 @@
       "med": {
         "pos": 19,
         "neg": 4,
-        "neu": 77,
-        "total": 100
+        "neu": 78,
+        "total": 101
       },
       "medSeen": [
         "26528e3d718d",
@@ -3674,7 +3771,8 @@
         "ec61b584e0bb",
         "6d5184254c4c",
         "50a238776348",
-        "f264b7280f27"
+        "f264b7280f27",
+        "7e3dae58565c"
       ],
       "nombreXlsx": "Alfaro Guerrero Iztarú"
     },
@@ -3695,8 +3793,8 @@
       "med": {
         "pos": 6,
         "neg": 2,
-        "neu": 85,
-        "total": 93
+        "neu": 90,
+        "total": 98
       },
       "medSeen": [
         "8346f2eaf5d8",
@@ -3792,7 +3890,12 @@
         "38f29009488d",
         "66cfbcb26a97",
         "1a05931db73f",
-        "96ea30d14ecf"
+        "96ea30d14ecf",
+        "01e0b06f46ff",
+        "e8c962f3be62",
+        "b2da90c298b4",
+        "91817e3844a1",
+        "6b858152d783"
       ],
       "nombreXlsx": "Vargas Brenes Rafael"
     },
@@ -3813,8 +3916,8 @@
       "med": {
         "pos": 1,
         "neg": 8,
-        "neu": 72,
-        "total": 81
+        "neu": 75,
+        "total": 84
       },
       "medSeen": [
         "a3b01178f3a6",
@@ -3897,7 +4000,10 @@
         "0bc243a03ccc",
         "f63612e3daa6",
         "521587dbed1e",
-        "eceaed1296f8"
+        "eceaed1296f8",
+        "8563f35868ab",
+        "987514c46599",
+        "85473ffa49c1"
       ],
       "nombreXlsx": "Valverde Palavicini Andrea"
     },
@@ -3918,8 +4024,8 @@
       "med": {
         "pos": 2,
         "neg": 2,
-        "neu": 77,
-        "total": 81
+        "neu": 78,
+        "total": 82
       },
       "medSeen": [
         "00b1f53a8ef7",
@@ -4002,7 +4108,8 @@
         "b61cfe06972e",
         "5b5bb15528e5",
         "2793499ac5d4",
-        "516ce1084c95"
+        "516ce1084c95",
+        "2b81716dc166"
       ],
       "nombreXlsx": "Badilla Chavaría Marco"
     },
@@ -4023,8 +4130,8 @@
       "med": {
         "pos": 6,
         "neg": 4,
-        "neu": 64,
-        "total": 74
+        "neu": 69,
+        "total": 79
       },
       "medSeen": [
         "b1260053c515",
@@ -4100,7 +4207,12 @@
         "4978ef71a2f8",
         "d07f08969674",
         "14e2efb4588d",
-        "c548c605c78f"
+        "c548c605c78f",
+        "7f7662660460",
+        "8be57c247336",
+        "7f2bd001ea6b",
+        "dfb80b1829a0",
+        "d6c1200d53ea"
       ],
       "nombreXlsx": "Alfaro Jiménez Karen"
     },
@@ -4119,10 +4231,10 @@
       "votAsis": 1911,
       "votTotal": 2169,
       "med": {
-        "pos": 32,
-        "neg": 7,
-        "neu": 51,
-        "total": 90
+        "pos": 36,
+        "neg": 9,
+        "neu": 62,
+        "total": 107
       },
       "medSeen": [
         "e07a8db3836a",
@@ -4214,7 +4326,24 @@
         "35b165c74e39",
         "15a52af41b5d",
         "e44767833d52",
-        "ad94dfe42dba"
+        "ad94dfe42dba",
+        "617f0c2301cb",
+        "51a268e6f3ff",
+        "dc045785f9c2",
+        "942914563e1b",
+        "da076a644e7f",
+        "cf66c5b0fc5c",
+        "0141848d1983",
+        "ea4b8f7e2d79",
+        "7983a71aad30",
+        "dcacb88547aa",
+        "e43b8f72a18d",
+        "026e51857238",
+        "b8ae509d5fb8",
+        "284777d52938",
+        "6d794d487a88",
+        "43a3c191551d",
+        "f27b3fa50bf3"
       ],
       "nombreXlsx": "Murillo Murillo Diana"
     },
@@ -4235,8 +4364,8 @@
       "med": {
         "pos": 19,
         "neg": 9,
-        "neu": 103,
-        "total": 131
+        "neu": 109,
+        "total": 137
       },
       "medSeen": [
         "d5e7ebef9f57",
@@ -4369,7 +4498,13 @@
         "b6c9cd50ec66",
         "5b631595f11e",
         "cbed0d34057e",
-        "36e6b5602967"
+        "36e6b5602967",
+        "e9b84b387660",
+        "763d481b3c12",
+        "7d04bf7a6151",
+        "033dabf913eb",
+        "26bf7c83c06a",
+        "00e57f039736"
       ],
       "nombreXlsx": "Hernández Ulloa Eder"
     },
@@ -4390,8 +4525,8 @@
       "med": {
         "pos": 13,
         "neg": 9,
-        "neu": 58,
-        "total": 80
+        "neu": 61,
+        "total": 83
       },
       "medSeen": [
         "3a3920fa97a8",
@@ -4473,7 +4608,10 @@
         "eef4446afc3b",
         "987514c46599",
         "898726060c45",
-        "89b6f2016814"
+        "89b6f2016814",
+        "89fba95679e7",
+        "dfb80b1829a0",
+        "bc925fc4fc5c"
       ],
       "nombreXlsx": "Sandí Morales Janice"
     },
@@ -4492,10 +4630,10 @@
       "votAsis": 1196,
       "votTotal": 2169,
       "med": {
-        "pos": 21,
+        "pos": 22,
         "neg": 8,
-        "neu": 73,
-        "total": 102
+        "neu": 93,
+        "total": 123
       },
       "medSeen": [
         "6fbfe8530466",
@@ -4600,7 +4738,28 @@
         "41eff9258ba8",
         "bc7572c553b6",
         "bb1926b263ce",
-        "e9a8803552cc"
+        "e9a8803552cc",
+        "8f39cae8b5bf",
+        "c2e9e1413a7e",
+        "5d41cdc663d0",
+        "b3689ac41fcf",
+        "0c212c440e60",
+        "0afc52046294",
+        "0282ba57864b",
+        "8c8ee2428fd6",
+        "eff6c0ec4e34",
+        "abeede4d2425",
+        "50c8756c044c",
+        "1cfdffc463ba",
+        "b3d59f85d60c",
+        "fa02d2cb656d",
+        "b0a6f091bcda",
+        "a7aca81959d7",
+        "3b1a33751ffe",
+        "a62cb99d7a72",
+        "eb5c9eeee5e9",
+        "fde6d5ca893c",
+        "1fbe212c1fb6"
       ],
       "nombreXlsx": "Padilla Villanueva Salvador"
     },
@@ -4621,8 +4780,8 @@
       "med": {
         "pos": 7,
         "neg": 0,
-        "neu": 67,
-        "total": 74
+        "neu": 70,
+        "total": 77
       },
       "medSeen": [
         "7dd496037997",
@@ -4698,7 +4857,10 @@
         "4d43b02dfa1a",
         "8f9f49f9a446",
         "5ce4fbadd575",
-        "074097f30c41"
+        "074097f30c41",
+        "23adfd0452ee",
+        "32654da4857c",
+        "df060c580c83"
       ],
       "nombreXlsx": "Hidalgo Solís Víctor"
     },
@@ -4717,10 +4879,10 @@
       "votAsis": 2152,
       "votTotal": 2169,
       "med": {
-        "pos": 16,
+        "pos": 17,
         "neg": 21,
-        "neu": 190,
-        "total": 227
+        "neu": 201,
+        "total": 239
       },
       "medSeen": [
         "8b8207561ce9",
@@ -4949,7 +5111,19 @@
         "a4da4886ead7",
         "d8677bf03e1c",
         "3e3d341878cf",
-        "2d67525528a1"
+        "2d67525528a1",
+        "41356cbb409d",
+        "d4528a606f4d",
+        "92a89b8bed34",
+        "e03a41180531",
+        "ff4e95b830f2",
+        "f2b195fd4546",
+        "b605f3d0eac5",
+        "63c62d5089bb",
+        "b6b386757687",
+        "906a62da8239",
+        "99c215de65e9",
+        "52899a41214d"
       ],
       "nombreXlsx": "Aguilar Vargas Ángela"
     },
@@ -4970,8 +5144,8 @@
       "med": {
         "pos": 4,
         "neg": 8,
-        "neu": 64,
-        "total": 76
+        "neu": 65,
+        "total": 77
       },
       "medSeen": [
         "fc2cf66ceab8",
@@ -5049,7 +5223,8 @@
         "2fd62e04b6cd",
         "3702a0e6ad09",
         "0a9c21290856",
-        "4b661f5758bb"
+        "4b661f5758bb",
+        "93e2937ce71c"
       ],
       "nombreXlsx": "Campos Villegas Ronald"
     },
@@ -5095,16 +5270,17 @@
       "votAsis": 1945,
       "votTotal": 2169,
       "med": {
-        "pos": 0,
+        "pos": 1,
         "neg": 0,
         "neu": 4,
-        "total": 4
+        "total": 5
       },
       "medSeen": [
         "b5f74cf9ef9c",
         "a31dc5658eff",
         "f53845316077",
-        "f36d4463892e"
+        "f36d4463892e",
+        "c6004b11af59"
       ],
       "nombreXlsx": "Lobo Vargas Norjelens María"
     },
@@ -5125,8 +5301,8 @@
       "med": {
         "pos": 1,
         "neg": 5,
-        "neu": 83,
-        "total": 89
+        "neu": 87,
+        "total": 93
       },
       "medSeen": [
         "8f2575f81b4b",
@@ -5218,7 +5394,11 @@
         "8d7c0d4e8138",
         "45a3b09c8efc",
         "27b64ca02f62",
-        "fb734ea3e9b5"
+        "fb734ea3e9b5",
+        "14f7390eaaae",
+        "aab6fa562ab6",
+        "b61b508ba6cf",
+        "ac17608172c2"
       ],
       "nombreXlsx": "Calderón Calderón Jesús"
     },
@@ -5260,10 +5440,10 @@
       "votAsis": 1872,
       "votTotal": 2169,
       "med": {
-        "pos": 57,
+        "pos": 61,
         "neg": 23,
-        "neu": 82,
-        "total": 162
+        "neu": 83,
+        "total": 167
       },
       "medSeen": [
         "e0770a1054b6",
@@ -5427,7 +5607,12 @@
         "ba8ffa190bae",
         "0da1e72e4721",
         "a1a5294a4452",
-        "9ea861792593"
+        "9ea861792593",
+        "7a8ad4116137",
+        "582ec5f8e670",
+        "45a3b09c8efc",
+        "d2a10bb6a060",
+        "a06350f84a3f"
       ],
       "nombreXlsx": "Villalta Flórez-Estrada José María"
     },
@@ -5446,10 +5631,10 @@
       "votAsis": 1884,
       "votTotal": 2169,
       "med": {
-        "pos": 16,
-        "neg": 11,
-        "neu": 73,
-        "total": 100
+        "pos": 17,
+        "neg": 13,
+        "neu": 75,
+        "total": 105
       },
       "medSeen": [
         "e07a8db3836a",
@@ -5555,7 +5740,12 @@
         "493988f6cd85",
         "ee4fa2167fb7",
         "425f212f48bb",
-        "7f7662660460"
+        "7f7662660460",
+        "8789c2a27093",
+        "5098762a7fe5",
+        "d1b2daae8557",
+        "a487b35b52c9",
+        "a81bb195d0da"
       ],
       "nombreXlsx": "Mora Vega Vianey"
     },
@@ -5576,8 +5766,8 @@
       "med": {
         "pos": 17,
         "neg": 2,
-        "neu": 76,
-        "total": 95
+        "neu": 78,
+        "total": 97
       },
       "medSeen": [
         "cddb16fdc62b",
@@ -5673,7 +5863,9 @@
         "0724789ea2e0",
         "a62cb99d7a72",
         "61cf4c6d54dc",
-        "80057cda32a9"
+        "80057cda32a9",
+        "c1cab6f693b4",
+        "5098762a7fe5"
       ],
       "nombreXlsx": "Trejos Mazariegos Antonio"
     },
@@ -5692,10 +5884,10 @@
       "votAsis": 1708,
       "votTotal": 2169,
       "med": {
-        "pos": 29,
-        "neg": 41,
-        "neu": 66,
-        "total": 136
+        "pos": 33,
+        "neg": 43,
+        "neu": 68,
+        "total": 144
       },
       "medSeen": [
         "b9438f1f463a",
@@ -5834,7 +6026,15 @@
         "d56190238cfb",
         "56188e05632b",
         "ea4b8f7e2d79",
-        "35b165c74e39"
+        "35b165c74e39",
+        "f3cbd62f80ff",
+        "7f43a3950e00",
+        "22e668ceeedf",
+        "758552caf3a3",
+        "e12a2f5d7dd3",
+        "6d86bc32fbb8",
+        "6eb2a14603ff",
+        "7f195806154b"
       ],
       "nombreXlsx": "Araya Sibaja Edgardo"
     },
@@ -5855,8 +6055,8 @@
       "med": {
         "pos": 22,
         "neg": 17,
-        "neu": 51,
-        "total": 90
+        "neu": 53,
+        "total": 92
       },
       "medSeen": [
         "1739a2ecf1e9",
@@ -5948,7 +6148,9 @@
         "cbed0d34057e",
         "98272b8a825f",
         "7884a5b0f845",
-        "b1f31f2334b5"
+        "b1f31f2334b5",
+        "50846dad4ce3",
+        "14f7390eaaae"
       ],
       "nombreXlsx": "Segura Artavia Sigrid"
     },
@@ -5967,10 +6169,10 @@
       "votAsis": 1452,
       "votTotal": 2169,
       "med": {
-        "pos": 30,
+        "pos": 31,
         "neg": 4,
-        "neu": 56,
-        "total": 90
+        "neu": 62,
+        "total": 97
       },
       "medSeen": [
         "0b9ae10d6b46",
@@ -6062,7 +6264,14 @@
         "d4c12bc4d811",
         "63318b2130b5",
         "6e865c51769a",
-        "1b41ee4d16cc"
+        "1b41ee4d16cc",
+        "c9d52ab8dc41",
+        "8789c2a27093",
+        "2b20ca5b1cab",
+        "be7ccea77f13",
+        "a90e6f4917a9",
+        "e12177d56ed3",
+        "a81bb195d0da"
       ],
       "nombreXlsx": "Sáenz Blanco Joselyn"
     },
@@ -6083,8 +6292,8 @@
       "med": {
         "pos": 7,
         "neg": 12,
-        "neu": 71,
-        "total": 90
+        "neu": 74,
+        "total": 93
       },
       "medSeen": [
         "608332cb8c46",
@@ -6178,7 +6387,10 @@
         "61e6ab6b4b02",
         "dc51664e2296",
         "04c15fc133d3",
-        "d08d256445ed"
+        "d08d256445ed",
+        "5e3b509bfade",
+        "1d7b584e80f3",
+        "eff6c0ec4e34"
       ],
       "nombreXlsx": "Román Mora María Eugenia"
     },
@@ -6197,10 +6409,10 @@
       "votAsis": 1201,
       "votTotal": 2169,
       "med": {
-        "pos": 89,
+        "pos": 95,
         "neg": 51,
-        "neu": 68,
-        "total": 208
+        "neu": 70,
+        "total": 216
       },
       "medSeen": [
         "c0d19e4ec312",
@@ -6410,7 +6622,15 @@
         "27b120252b9a",
         "ef966bd9fab0",
         "eff49096c417",
-        "2afa1576c245"
+        "2afa1576c245",
+        "ecb3a86cbfe7",
+        "5098762a7fe5",
+        "49d3c69cb6ba",
+        "9bfe01318d7c",
+        "cdb38036ef78",
+        "d8d1337bc32e",
+        "4febd0a696be",
+        "0703679a9a3b"
       ],
       "nombreXlsx": "Dobles Camargo Claudia"
     },
@@ -6429,10 +6649,10 @@
       "votAsis": 1453,
       "votTotal": 2169,
       "med": {
-        "pos": 69,
+        "pos": 70,
         "neg": 21,
-        "neu": 118,
-        "total": 208
+        "neu": 135,
+        "total": 226
       },
       "medSeen": [
         "6ff8d054ed4e",
@@ -6642,7 +6862,25 @@
         "a6412c34f46c",
         "52b6cf9224fe",
         "02ac17a802d7",
-        "b1f31f2334b5"
+        "b1f31f2334b5",
+        "5098762a7fe5",
+        "c3ed2bb7827f",
+        "a7f86253dd30",
+        "068c6f8e613d",
+        "81aef4b12ca8",
+        "b3689ac41fcf",
+        "593e73a6552d",
+        "89fba95679e7",
+        "d3803e6d7572",
+        "e9b84b387660",
+        "8f9f49f9a446",
+        "833751763b61",
+        "fedd80a5d3d5",
+        "78976a1d61d0",
+        "0bd08924e7c7",
+        "df060c580c83",
+        "50c8756c044c",
+        "c2011691823b"
       ],
       "nombreXlsx": "Gordienko López Abril"
     }
